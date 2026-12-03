@@ -18170,5 +18170,34 @@ Heather...</itunes:subtitle>
 			<itunes:episode>217</itunes:episode>
 			<itunes:episodeType>full</itunes:episodeType>
 		</item>
+		<item>
+			<title>Episode 207: Conan the Barbarian (1982)</title>
+			<link>
+			https://www.projectionboothpodcast.com/2015/02/episode-207-conan-barbarian.html
+			</link>
+			<description>
+			Let us tell you of the days of high adventure....
+			In a truly epic episode of The Projection Booth, we look at John Milius's Conan the Barbarian. The film put Arnold Schwarzenegger on the map and kicked-off years of sword & sorcery imitators.
+
+			Along with El Goro of Talk without Rhythm and Josh Hadley of Radiodrome, we explore the fiction of Robert E. Howard, the Marvel Comics version of the Barbarian and the subsequent sequels and reboot to the 1982 film.
+
+			Clocking in at seven hours, this is not a podcast for the weak.
+			</description>
+			<guid isPermaLink="false">https://api.spreaker.com/episode/49340895</guid>
+			<pubDate>Wed, 25 February 2015 07:00:05 +0000</pubDate>
+			<enclosure url="https://dts.podtrac.com/redirect.mp3/https://op3.dev/e/api.spreaker.com/v2/episodes/49340895/download.mp3" length="24777590" type="audio/mpeg"/>
+			<itunes:author>Weirding Way Media</itunes:author>
+			<itunes:subtitle>
+			In a truly epic episode of The Projection Booth, we look at John Milius's Conan the Barbarian. The film put Arnold Schwarzenegger on the map and kicked-off years of sword & sorcery imitators.
+			</itunes:subtitle>
+			<itunes:summary>
+			In a truly epic episode of The Projection Booth, we look at John Milius's Conan the Barbarian. The film put Arnold Schwarzenegger on the map and kicked-off years of sword & sorcery imitators.
+			</itunes:summary>
+			<itunes:explicit>false</itunes:explicit>
+			<itunes:image href="https://www.projectionboothpodcast.com/uploads/img/f0/f03fc6414842/w220.webp"/>
+			<itunes:season>1</itunes:season>
+			<itunes:episode>207</itunes:episode>
+			<itunes:episodeType>full</itunes:episodeType>
+		</item>
 	</channel>
 </rss>
