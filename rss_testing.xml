@@ -34,7 +34,7 @@
 		<itunes:explicit>true</itunes:explicit>
 		<itunes:type>episodic</itunes:type>
 		<podcast:funding url="https://www.spreaker.com/podcast/the-projection-booth-podcast--5513239/support?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=rss">Support the podcast!</podcast:funding>
-		item>
+		<item>
 			<title>Special Report: Drift (2026)</title>
 			<link>
 			https://www.spreaker.com/episode/special-report-drift-2026--71660839
@@ -18177,6 +18177,7 @@ Heather...</itunes:subtitle>
 			</link>
 			<description>
 			Let us tell you of the days of high adventure....
+			
 			In a truly epic episode of The Projection Booth, we look at John Milius's Conan the Barbarian. The film put Arnold Schwarzenegger on the map and kicked-off years of sword & sorcery imitators.
 
 			Along with El Goro of Talk without Rhythm and Josh Hadley of Radiodrome, we explore the fiction of Robert E. Howard, the Marvel Comics version of the Barbarian and the subsequent sequels and reboot to the 1982 film.
@@ -18194,7 +18195,7 @@ Heather...</itunes:subtitle>
 			In a truly epic episode of The Projection Booth, we look at John Milius's Conan the Barbarian. The film put Arnold Schwarzenegger on the map and kicked-off years of sword & sorcery imitators.
 			</itunes:summary>
 			<itunes:explicit>false</itunes:explicit>
-			<itunes:image href="https://d3wo5wojvuv7l.cloudfront.net/t_square_limited_320/images.spreaker.com/original/e9dcc73ecb290e18ae646a8bc057e7ad.jpg"/>
+			<itunes:image href="https://www.projectionboothpodcast.com/uploads/img/f0/f03fc6414842/w220.webp"/>
 			<itunes:season>1</itunes:season>
 			<itunes:episode>207</itunes:episode>
 			<itunes:episodeType>full</itunes:episodeType>
